@@ -1,5 +1,5 @@
 {% set name = "py-solc-x" %}
-{% set version = "2.1.0" %}
+{% set version = "2.2.0" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: aa78ea0ae6df87729280532400d7529a3d881dbe4e77db27ea173a7ce6329a05
+  sha256: 6e8598fedd39f20209f5c0571ceb00d54dfc2e1afac593da8def3cc861a418f0
 
 build:
   number: 0
